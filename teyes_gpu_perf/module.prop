@@ -1,0 +1,6 @@
+id=teyes_gpu_perf
+name=Teyes UIS7862A GPU Performance Profile
+version=1.0
+versionCode=1
+author=Custom
+description=Sets Mali-G52 devfreq polling_interval=30ms and min_freq=614.4MHz on boot (keeps thermal-devfreq-0 active)

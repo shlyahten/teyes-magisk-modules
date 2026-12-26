@@ -1,0 +1,6 @@
+id=teyes_remote_access
+name=Teyes Remote Access (ADB TCP + WireGuard Watchdog)
+version=1.0
+versionCode=1
+author=Custom
+description=Enables ADB over TCP (port 5555) after boot and runs the WireGuard tunnel (Teyes) watchdog
