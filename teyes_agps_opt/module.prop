@@ -1,0 +1,6 @@
+id=teyes_agps_opt
+name=Teyes UIS7862A A-GPS & NTP Optimizer
+version=1.0
+versionCode=1
+author=Rubilnik
+description=Optimizes Marlin3Lite GNSS on UIS7862A: SUPL supl.google.com:7275 (TLS, v2.0.0, IPV4), NTP ru.pool.ntp.org, assisted_gps_enabled=1, and SLEEP-ENABLE=TRUE guard

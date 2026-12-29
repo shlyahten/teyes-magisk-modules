@@ -23,6 +23,15 @@ MODULES = {
         "adbd_tcp.sh",
         "wg_watchdog.sh",
     ],
+    "teyes_agps_opt": [
+        "module.prop",
+        "customize.sh",
+        "post-fs-data.sh",
+        "service.sh",
+        "uninstall.sh",
+        "system/vendor/etc/supl.xml",
+        "system/etc/gps_debug.conf",
+    ],
 }
 
 

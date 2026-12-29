@@ -10,6 +10,7 @@
 |---|---|---|---|
 | [`teyes_gpu_perf`](teyes_gpu_perf/) | `1.0` | Профиль производительности Mali-G52: `polling_interval = 30 мс`, `min_freq = 614.4 МГц` (штатный термоконтроль остаётся активным) | [teyes_gpu_perf/README.md](teyes_gpu_perf/README.md) |
 | [`teyes_remote_access`](teyes_remote_access/) | `1.0` | Включение ADB over TCP (порт `5555`) после загрузки и watchdog для WireGuard-туннеля `Teyes` | [teyes_remote_access/README.md](teyes_remote_access/README.md) |
+| [`teyes_agps_opt`](teyes_agps_opt/) | `1.0` | Оптимизация A-GPS (`supl.google.com:7275` TLS v2.0 `IPV4`), NTP (`ru.pool.ntp.org`), `assisted_gps_enabled=1` и защита `SLEEP-ENABLE=TRUE` для `Marlin3Lite` | [teyes_agps_opt/README.md](teyes_agps_opt/README.md) |
 
 ## Целевое устройство
 
@@ -30,6 +31,7 @@
 Готовые архивы появятся в каталоге `dist/`:
 * `dist/teyes_gpu_perf-v1.0.zip`
 * `dist/teyes_remote_access-v1.0.zip`
+* `dist/teyes_agps_opt-v1.0.zip`
 
 *(Можно также собрать один конкретный модуль: `./build.sh teyes_gpu_perf`.)*
 
@@ -66,12 +68,25 @@ adb reboot
 │   ├── customize.sh
 │   ├── service.sh
 │   └── uninstall.sh
-└── teyes_remote_access/
+├── teyes_remote_access/
+│   ├── README.md
+│   ├── module.prop
+│   ├── customize.sh
+│   ├── service.sh
+│   ├── uninstall.sh
+│   ├── adbd_tcp.sh
+│   └── wg_watchdog.sh
+└── teyes_agps_opt/
     ├── README.md
     ├── module.prop
     ├── customize.sh
+    ├── post-fs-data.sh
     ├── service.sh
     ├── uninstall.sh
-    ├── adbd_tcp.sh
-    └── wg_watchdog.sh
+    └── system/
+        ├── etc/
+        │   └── gps_debug.conf
+        └── vendor/
+            └── etc/
+                └── supl.xml
 ```
